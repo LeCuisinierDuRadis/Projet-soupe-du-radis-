@@ -1,9 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Projet soupe du radis — code FICTIF et BLAGUE.
-
-Ce fichier ne fait pas vraiment de la soupe : c'est la conception
-de la soupe écrite comme si on écrivait du code Python.
+Projet soupe du radis
 """
 
 
